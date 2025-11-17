@@ -1,0 +1,82 @@
+.grid-container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(4, 185px);
+  gap: 20px;
+  width: 45vw;
+  height: 87vh;
+  margin-left: 10px;
+}
+
+.grid-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  font-size: 13px;
+  border-radius: 8px;
+}
+
+.imagen-slide {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border: 5px solid #ec244f;
+  border-radius: 15px;
+}
+
+@keyframes parpadeo {
+  0% {
+    background-color: red;
+    color: white;
+    border-color: red;
+  }
+
+  50% {
+    background-color: white;
+    color: red;
+    border-color: red;
+  }
+
+  100% {
+    background-color: red;
+    color: white;
+    border-color: red;
+  }
+}
+
+.badge-llamando {
+  font-size: 1.2rem;
+  padding: 10px;
+  animation: parpadeo 1s infinite;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.badge-atendiendo {
+  background-color: #00c851;
+  color: white;
+  font-size: 1.1rem;
+  padding: 8px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+th {
+  font-size: 1.5rem !important;
+}
+
+td {
+  font-size: 1.45rem !important;
+}
+
+.container-fluid {
+  background: #ecebeb !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}

@@ -1,0 +1,13 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+  },
+  "devDependencies": {
+    "axios": "^1.6.1"
+  },
+  "dependencies": {
+    "laravel-echo": "^1.19.0",
+    "pusher-js": "^8.4.0-rc2"
+  }
+}

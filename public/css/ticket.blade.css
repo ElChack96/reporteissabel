@@ -1,0 +1,91 @@
+.container-fluid .item {
+    display: flex;
+    background: #ffffff;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.container-fluid .item-left {
+    padding: 5px 10px;
+    border-left: 2px dotted #999;
+}
+
+.container-fluid .item-left .event {
+    font-size: 16px;
+    color: #555;
+}
+
+.tickets {
+    background: #10ca93;
+    color: #fff;
+    padding: 4px 8px;
+    font-size: 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+.item-card .position-relative h3 {
+    font-size: 1rem;
+    margin-top: 50px;
+}
+
+.item-card .position-relative h2 {
+    font-size: 1.2rem;
+}
+
+@keyframes parpadeo {
+    0% {
+        background-color: red;
+        color: white;
+        border-color: red;
+    }
+
+    50% {
+        background-color: white;
+        color: red;
+        border-color: red;
+    }
+
+    100% {
+        background-color: red;
+        color: white;
+        border-color: red;
+    }
+}
+
+.badge-llamando {
+    font-size: 1.2rem;
+    padding: 10px;
+    animation: parpadeo 1s infinite;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.badge-atendiendo {
+    background-color: #00c851;
+    color: white;
+    font-size: 1.1rem;
+    padding: 8px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.item-card {
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.item-card:hover {
+    transform: scale(1.05);
+}
+
+.item {
+    padding: 15px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+}

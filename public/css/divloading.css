@@ -1,0 +1,19 @@
+/* LOADING STYLE */
+#divLoading{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #00000087;
+    z-index: 9999;    
+    display: none;
+}            
+   #subdivLoading{
+    padding: 5px;
+    background: white;
+    border-radius:5px;
+
+   }         
